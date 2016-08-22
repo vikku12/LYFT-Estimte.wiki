@@ -1,0 +1,1 @@
+Get [Free Lyft Estimate](http://lyftestimate.org/) for your ride. Simply enter your pickup and drop locations for the Lyft ride and our app will show you the estimated fare along with the nearest cab availability and cheapest ride options.
